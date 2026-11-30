@@ -1,0 +1,103 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>까맣게 칠해도 누군지 알까? 팀 포트리스 2의 &#39;실루엣 테스트&#39; | ANITALK 하루공부</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"><link rel="canonical" href="https://kajam0623-rgb.github.io/anitalk-harugongbu/study/2026-12-07/">
+<meta property="og:type" content="article"><meta property="og:title" content="까맣게 칠해도 누군지 알까? 팀 포트리스 2의 &#39;실루엣 테스트&#39;">
+<meta property="og:description" content="게임 회사 밸브는 캐릭터 9명을 까맣게 칠해도 누군지 알아보게 만들었어요. 비결은 몸 비율, 무기, 모자·신발이 만드는 윤곽이었어요."><meta property="og:url" content="https://kajam0623-rgb.github.io/anitalk-harugongbu/study/2026-12-07/">
+
+<meta name="description" content="게임 회사 밸브는 캐릭터 9명을 까맣게 칠해도 누군지 알아보게 만들었어요. 비결은 몸 비율, 무기, 모자·신발이 만드는 윤곽이었어요."><style>
+:root{--ink:#111;--sub:#555;--line:#e4e4e4;--bg:#fff;--soft:#f6f6f6;--accent:#c62828;--ok:#1b6e3a;--warn:#8a5a00}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.75;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:2px solid var(--ink);padding:14px 0 10px}
+header.top .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.brand{font-weight:800;letter-spacing:.02em;font-size:15px;text-decoration:none}
+.brand b{color:var(--accent)}
+.meta{font-size:13px;color:var(--sub)}
+h1{font-size:28px;line-height:1.35;margin:28px 0 10px;letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--sub);margin:0 0 22px}
+figure{margin:0 0 26px}
+figure img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
+figcaption{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.5}
+h2{font-size:19px;margin:34px 0 8px;padding-top:14px;border-top:1px solid var(--line)}
+.body p{margin:0 0 14px;text-align:justify;word-break:break-all}
+.box{background:var(--soft);padding:16px 18px;margin:26px 0}
+.box h3{margin:0 0 6px;font-size:15px;color:var(--accent)}
+.box p,.box ol{margin:0}
+.box ol{padding-left:20px}
+.sources{font-size:14px;line-height:1.6;color:var(--sub)}
+.sources li{margin-bottom:6px;word-break:break-all}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+button,.btn{min-height:44px;padding:10px 16px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:inherit;font-size:15px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.btn.primary,button.primary{background:var(--ink);color:#fff}
+button.danger{border-color:var(--accent);color:var(--accent)}
+nav.pn{display:flex;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);padding:16px 0 40px;font-size:15px}
+.note{font-size:13px;color:var(--sub)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid currentColor;line-height:1.6}
+.tag.verified,.tag.published,.tag.accepted{color:var(--ok)}
+.tag.needs_review,.tag.unknown,.tag.failed,.tag.rejected{color:var(--accent)}
+.tag.skipped,.tag.draft,.tag.withdrawn,.tag.approved{color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}
+textarea,input[type=text],input[type=password],input[type=date]{width:100%;font:inherit;font-size:15px;padding:10px;border:1px solid #bbb}
+textarea{min-height:120px}
+label{display:block;font-size:14px;font-weight:700;margin:14px 0 4px}
+.err{color:var(--accent)}
+.kcard{border:1px solid var(--line);max-width:340px;font-size:14px}
+.kcard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--soft)}
+.kcard .t{padding:10px 12px}
+.kcard .t b{display:block;font-size:15px}
+.kcard .kb{display:flex;border-top:1px solid var(--line)}
+.kcard .kb span{flex:1;text-align:center;padding:9px;border-left:1px solid var(--line)}
+.kcard .kb span:first-child{border-left:0}
+pre.copy{white-space:pre-wrap;word-break:break-all;background:var(--soft);padding:14px;font-size:13px;line-height:1.6;max-height:360px;overflow:auto}
+@media (max-width:480px){h1{font-size:24px}body{font-size:16px}}
+</style></head><body><header class="top"><div class="wrap"><a class="brand" href="/anitalk-harugongbu/study">ANITALK <b>하루공부</b></a><span class="meta">시즌 2</span></div></header><main class="wrap"><p class="meta">12월 7일 월요일 · 캐릭터 창작</p>
+<h1>까맣게 칠해도 누군지 알까? 팀 포트리스 2의 &#39;실루엣 테스트&#39;</h1><p class="lead">게임 회사 밸브는 캐릭터 9명을 까맣게 칠해도 누군지 알아보게 만들었어요. 비결은 몸 비율, 무기, 모자·신발이 만드는 윤곽이었어요.</p>
+<div class="body"><h2>그림자만 봐도 알아보는 캐릭터</h2><p>2007년에 나온 게임 「팀 포트리스 2」에는 스카웃, 솔저, 파이로, 데모맨, 헤비, 엔지니어, 메딕, 스나이퍼, 스파이까지 9명의 캐릭터가 나와요. 만든 회사 밸브는 같은 해 발표한 논문에서, 이 캐릭터들은 안쪽 명암을 하나도 넣지 않은 실루엣(검은 그림자 모양)만 봐도 바로 알아볼 수 있다고 밝혔어요. 밸브는 개발 초기 콘셉트 단계에서 디자인이 잘 됐는지 확인하는 방법으로 이 &#39;실루엣 테스트&#39;를 썼어요.</p><h2>왜 실루엣이 먼저일까</h2><p>여럿이 싸우는 게임에서는 멀리 있든 가까이 있든, 어느 각도에서 보든 상대가 누군지 아주 빨리 알아봐야 해요. 캐릭터마다 하는 일이 달라서, 누가 오는지 알아야 어떻게 대응할지 정할 수 있거든요. 그래서 밸브는 9명의 실루엣을 서로 아주 다르게 일부러 설계했어요. 논문은 빠르게 움직이는 장면에서 사람들이 작은 디테일보다 큰 덩어리 모양을 먼저 본다고 설명해요. 만화도 같아요. 작은 컷, 먼 거리, 빠른 액션에서 독자는 얼굴보다 몸 모양으로 캐릭터를 알아봐요.</p><h2>모양을 가르는 재료</h2><p>밸브가 실루엣을 다르게 만든 재료는 몸 비율, 손에 든 무기, 그리고 모자·신발·옷 주름이 만드는 윤곽선이에요. 옷 주름도 겉 윤곽과 같은 흐름으로 그려서 실루엣이 더 또렷해 보이게 했어요. 이 게임은 레이엔데커, 딘 콘웰, 노먼 록웰 같은 20세기 초 미국 삽화가의 그림을 참고했는데, 이들은 강하고 개성 있는 실루엣으로 유명했어요. 검은 외곽선 대신 테두리에 빛을 넣어 모양을 살린 것도 이 삽화가들에게서 가져온 방법이에요.</p><h2>흔한 실수</h2><p>캐릭터를 처음 디자인할 때는 얼굴과 옷 무늬에 공을 들이기 쉬워요. 그런데 무늬와 작은 장식은 까맣게 칠하면 다 사라져요. 캐릭터 여럿이 키와 몸매가 비슷하고 머리 색만 다르다면, 작은 컷이나 먼 장면에서는 구분이 어려워져요. 디테일은 나중에 얹고, 큰 모양부터 서로 다르게 잡는 것이 순서예요.</p></div><div class="box"><h3>꼭 기억할 것</h3><ol><li>좋은 캐릭터는 까맣게 칠한 실루엣만으로도 알아볼 수 있어요.</li><li>모양을 가르는 재료는 몸 비율·무기·모자·신발·옷 주름이에요.</li><li>작은 무늬보다 큰 덩어리 모양을 먼저 다르게 잡아요.</li></ol></div><div class="box"><h3>생각 질문</h3><p>좋아하는 만화·게임 캐릭터 중 그림자만 봐도 알아볼 캐릭터는 누구이고, 어느 부분 덕분일까요?</p></div><div class="box"><h3>1컷 미션</h3><p>내 캐릭터 3명을 까맣게 칠한 실루엣으로만 나란히 그려 보세요. 친구가 누가 누군지 못 맞히면 몸 비율이나 모자, 소품 하나를 바꿔 보세요.</p></div><h2>참고자료</h2><ol class="sources"><li><a href="https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf" target="_blank" rel="noopener noreferrer">Illustrative Rendering in Team Fortress 2</a> · Valve (NPAR 2007 논문)</li><li><a href="https://en.wikipedia.org/wiki/Team_Fortress_2" target="_blank" rel="noopener noreferrer">Team Fortress 2</a> · Wikipedia (영어판)</li></ol>
+<div class="btns"><button type="button" data-l="전체 원고 복사" onclick="hgCopy('hg-copy',this)">전체 원고 복사</button>
+<button type="button" data-l="링크 복사" onclick="hgCopy('hg-url',this)">링크 복사</button>
+</div>
+<pre id="hg-copy" hidden>[ANITALK 하루공부] 2026-12-07 월요일 · 캐릭터 창작
+
+까맣게 칠해도 누군지 알까? 팀 포트리스 2의 &#39;실루엣 테스트&#39;
+게임 회사 밸브는 캐릭터 9명을 까맣게 칠해도 누군지 알아보게 만들었어요. 비결은 몸 비율, 무기, 모자·신발이 만드는 윤곽이었어요.
+
+그림자만 봐도 알아보는 캐릭터
+2007년에 나온 게임 「팀 포트리스 2」에는 스카웃, 솔저, 파이로, 데모맨, 헤비, 엔지니어, 메딕, 스나이퍼, 스파이까지 9명의 캐릭터가 나와요. 만든 회사 밸브는 같은 해 발표한 논문에서, 이 캐릭터들은 안쪽 명암을 하나도 넣지 않은 실루엣(검은 그림자 모양)만 봐도 바로 알아볼 수 있다고 밝혔어요. 밸브는 개발 초기 콘셉트 단계에서 디자인이 잘 됐는지 확인하는 방법으로 이 &#39;실루엣 테스트&#39;를 썼어요.
+
+왜 실루엣이 먼저일까
+여럿이 싸우는 게임에서는 멀리 있든 가까이 있든, 어느 각도에서 보든 상대가 누군지 아주 빨리 알아봐야 해요. 캐릭터마다 하는 일이 달라서, 누가 오는지 알아야 어떻게 대응할지 정할 수 있거든요. 그래서 밸브는 9명의 실루엣을 서로 아주 다르게 일부러 설계했어요. 논문은 빠르게 움직이는 장면에서 사람들이 작은 디테일보다 큰 덩어리 모양을 먼저 본다고 설명해요. 만화도 같아요. 작은 컷, 먼 거리, 빠른 액션에서 독자는 얼굴보다 몸 모양으로 캐릭터를 알아봐요.
+
+모양을 가르는 재료
+밸브가 실루엣을 다르게 만든 재료는 몸 비율, 손에 든 무기, 그리고 모자·신발·옷 주름이 만드는 윤곽선이에요. 옷 주름도 겉 윤곽과 같은 흐름으로 그려서 실루엣이 더 또렷해 보이게 했어요. 이 게임은 레이엔데커, 딘 콘웰, 노먼 록웰 같은 20세기 초 미국 삽화가의 그림을 참고했는데, 이들은 강하고 개성 있는 실루엣으로 유명했어요. 검은 외곽선 대신 테두리에 빛을 넣어 모양을 살린 것도 이 삽화가들에게서 가져온 방법이에요.
+
+흔한 실수
+캐릭터를 처음 디자인할 때는 얼굴과 옷 무늬에 공을 들이기 쉬워요. 그런데 무늬와 작은 장식은 까맣게 칠하면 다 사라져요. 캐릭터 여럿이 키와 몸매가 비슷하고 머리 색만 다르다면, 작은 컷이나 먼 장면에서는 구분이 어려워져요. 디테일은 나중에 얹고, 큰 모양부터 서로 다르게 잡는 것이 순서예요.
+
+꼭 기억할 것
+1) 좋은 캐릭터는 까맣게 칠한 실루엣만으로도 알아볼 수 있어요.
+2) 모양을 가르는 재료는 몸 비율·무기·모자·신발·옷 주름이에요.
+3) 작은 무늬보다 큰 덩어리 모양을 먼저 다르게 잡아요.
+
+생각 질문
+좋아하는 만화·게임 캐릭터 중 그림자만 봐도 알아볼 캐릭터는 누구이고, 어느 부분 덕분일까요?
+
+1컷 미션
+내 캐릭터 3명을 까맣게 칠한 실루엣으로만 나란히 그려 보세요. 친구가 누가 누군지 못 맞히면 몸 비율이나 모자, 소품 하나를 바꿔 보세요.
+
+참고자료
+1) Illustrative Rendering in Team Fortress 2 · Valve (NPAR 2007 논문) https://steamcdn-a.akamaihd.net/apps/valve/2007/NPAR07_IllustrativeRenderingInTeamFortress2.pdf
+2) Team Fortress 2 · Wikipedia (영어판) https://en.wikipedia.org/wiki/Team_Fortress_2
+
+전체 글 보기
+https://kajam0623-rgb.github.io/anitalk-harugongbu/study/2026-12-07/</pre><pre id="hg-url" hidden>https://kajam0623-rgb.github.io/anitalk-harugongbu/study/2026-12-07/</pre>
+<nav class="pn"><span><a href="/anitalk-harugongbu/study/2026-12-01">← 2천 년 전 로마에도 아파트가 있었다? 인술라의 꼭대기 층이 가장 쌌던 이유</a></span><span><a href="/anitalk-harugongbu/study/2026-12-08">스타워즈가 일부러 따라 한 이야기 뼈대, &#39;영웅의 여정&#39; 12단계 →</a></span></nav>
+</main><script>
+function hgCopy(id,btn){var t=document.getElementById(id).textContent;function ok(){btn.textContent='복사됨';setTimeout(function(){btn.textContent=btn.dataset.l},1500)}
+function manual(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.top='0';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')?ok():alert('길게 눌러 직접 복사해 주세요')}catch(e){alert('길게 눌러 직접 복사해 주세요')}document.body.removeChild(a)}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,manual)}else manual()}</script></body></html>
